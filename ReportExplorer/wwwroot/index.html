@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report Configuration Explorer</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Oracle Report Configurations</p>
+      <h1>Report Configuration Table Explorer</h1>
+      <p class="subtitle">Browse by menu number, then click any report name to execute its SQL and view the output rows.</p>
+    </header>
+
+    <main>
+      <section class="menu-section">
+        <div class="section-header">
+          <h2>Menu Columns</h2>
+          <p id="status-text" class="status">Loading report configurations...</p>
+        </div>
+        <div id="menu-grid" class="menu-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="detail-section" aria-live="polite">
+        <h2>Selected Report Output</h2>
+        <div id="detail-panel" class="detail-panel detail-panel-empty">
+          <p>Select a report name above to view its details.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "/src/wwwroot/app.js",
+      "PackagePath": "staticwebassets/app.js"
+    },
+    {
+      "Id": "/src/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/src/wwwroot/styles.css",
+      "PackagePath": "staticwebassets/styles.css"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.ReportExplorer.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.ReportExplorer.props",
+      "PackagePath": "build\\ReportExplorer.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.ReportExplorer.props",
+      "PackagePath": "buildMultiTargeting\\ReportExplorer.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.ReportExplorer.props",
+      "PackagePath": "buildTransitive\\ReportExplorer.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

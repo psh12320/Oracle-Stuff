@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "PN7vGK3LoiWmV3Gj2Y29VJqJDddaD1xSlS0eoUdmV3c=",
+  "Source": "ReportExplorer",
+  "BasePath": "_content/ReportExplorer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ReportExplorer/wwwroot",
+      "Source": "ReportExplorer",
+      "ContentRoot": "/src/wwwroot/",
+      "BasePath": "_content/ReportExplorer",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/src/wwwroot/app.js",
+      "SourceId": "ReportExplorer",
+      "SourceType": "Discovered",
+      "ContentRoot": "/src/wwwroot/",
+      "BasePath": "_content/ReportExplorer",
+      "RelativePath": "app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/app.js"
+    },
+    {
+      "Identity": "/src/wwwroot/index.html",
+      "SourceId": "ReportExplorer",
+      "SourceType": "Discovered",
+      "ContentRoot": "/src/wwwroot/",
+      "BasePath": "_content/ReportExplorer",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/src/wwwroot/styles.css",
+      "SourceId": "ReportExplorer",
+      "SourceType": "Discovered",
+      "ContentRoot": "/src/wwwroot/",
+      "BasePath": "_content/ReportExplorer",
+      "RelativePath": "styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/styles.css"
+    }
+  ]
+}
